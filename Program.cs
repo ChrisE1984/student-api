@@ -22,7 +22,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("http://localhost:3000", "https://fetch-get-and-post-nine.vercel.app/")
         .AllowAnyHeader()
         .AllowAnyMethod();
     });
